@@ -1,0 +1,40 @@
+Online Retail Sales Analytics – Power BI
+
+Project Overview
+An interactive Power BI project analyzing online retail sales data to identify sales trends, product performance, customer behavior, and country-wise revenue.
+
+TOOLS USED
+* Power BI
+* Power Query
+* DAX
+* Data Visualization
+
+DASHBOARD PAGES
+1.Sales Overview
+2.Product Performance
+3.Customer & Country Analysis
+
+KEY ANALYCIS
+# Total Revenue
+# Total Orders
+# Total Customers
+# Average Order Value
+# Monthly Revenue Trends
+# Top 5 Products
+# Country-wise Revenue
+# Cumulative Revenue
+
+SKILL DEMONISTERED
+*Data Cleaning
+* Data Transformation
+* Data Modeling
+* DAX Measures
+* Dashboard Design
+* Business Analysis
+
+DATASET;
+Online Retail Dataset – UCI Machine Learning Repository.
+
+Author
+
+Rahulraj R N
